@@ -70,6 +70,6 @@ Entrega: PDF + link do app (publicado no GitHub Pages ou Netlify; protegido por 
 ## 10. Pendências antes de vender
 - [ ] Definir o **nome do autor/marca** (hoje está "Código Divino" — editar `AUTOR` em `gerar_ebook.py`)
 - [ ] Capa final (o PDF tem capa tipográfica; dá para fazer um mockup 3D no Canva para a página de vendas)
-- [ ] Publicar o app e incluir o link na entrega. Para virar app instalável, faltam os arquivos `manifest.webmanifest`, `icon-192.png` e `sw.js`
+- [ ] Publicar o app e incluir o link na entrega (já instalável e funciona offline)
 - [ ] Criar os bônus 3 e o order bump (o agente `criador-ebooks` pode escrever)
 - [ ] Escolher a plataforma e o preço final

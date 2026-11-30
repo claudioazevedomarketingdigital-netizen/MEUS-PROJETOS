@@ -304,7 +304,7 @@ Meta do dia: **Plantar uma boa semente** ☐
 
 ## Código 07 — O Código do Propósito
 
-> “…planos de paz, e não de mal.”  
+> “Porque eu bem sei os pensamentos que tenho a vosso respeito, diz o Senhor; pensamentos de paz, e não de mal, para vos dar o fim que esperais.”  
 > — *Jeremias 29:11*
 
 ### Para refletir
